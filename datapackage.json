@@ -1,0 +1,10 @@
+{
+  "name": "us-llc-costs-non-residents",
+  "title": "US LLC costs and bank country rules for non-US residents",
+  "homepage": "https://www.uscompanycost.com/data/",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/" }],
+  "resources": [
+    { "name": "us-llc-costs", "path": "data/us-llc-costs.csv", "format": "csv", "mediatype": "text/csv", "encoding": "utf-8" },
+    { "name": "us-bank-country-rules", "path": "data/us-bank-country-rules.csv", "format": "csv", "mediatype": "text/csv", "encoding": "utf-8" }
+  ]
+}

@@ -1,0 +1,197 @@
+country_code,country,mercury_refuses,relay_refuses,bluevine_accepts,checked
+AF,Afghanistan,yes,yes,no,2026-12-23
+AL,Albania,yes,no,no,2026-12-23
+DZ,Algeria,no,no,no,2026-12-23
+AD,Andorra,no,no,no,2026-12-23
+AO,Angola,yes,no,no,2026-12-23
+AG,Antigua & Barbuda,no,no,no,2026-12-23
+AR,Argentina,no,no,no,2026-12-23
+AM,Armenia,no,no,no,2026-12-23
+AU,Australia,no,no,yes,2026-12-23
+AT,Austria,no,no,no,2026-12-23
+AZ,Azerbaijan,no,no,no,2026-12-23
+BS,Bahamas,no,no,no,2026-12-23
+BH,Bahrain,no,no,no,2026-12-23
+BD,Bangladesh,yes,no,no,2026-12-23
+BB,Barbados,no,no,no,2026-12-23
+BY,Belarus,yes,yes,no,2026-12-23
+BE,Belgium,no,no,yes,2026-12-23
+BZ,Belize,no,no,no,2026-12-23
+BJ,Benin,no,no,no,2026-12-23
+BT,Bhutan,yes,no,no,2026-12-23
+BO,Bolivia,no,no,no,2026-12-23
+BA,Bosnia & Herzegovina,yes,yes,no,2026-12-23
+BW,Botswana,no,no,no,2026-12-23
+BR,Brazil,no,no,no,2026-12-23
+BN,Brunei,no,no,no,2026-12-23
+BG,Bulgaria,no,no,no,2026-12-23
+BF,Burkina Faso,yes,yes,no,2026-12-23
+BI,Burundi,yes,yes,no,2026-12-23
+KH,Cambodia,yes,yes,no,2026-12-23
+CM,Cameroon,yes,no,no,2026-12-23
+CA,Canada,no,no,yes,2026-12-23
+CV,Cape Verde,no,no,no,2026-12-23
+CF,Central African Republic,yes,yes,no,2026-12-23
+TD,Chad,no,no,no,2026-12-23
+CL,Chile,no,no,no,2026-12-23
+CN,China,no,no,no,2026-12-23
+CO,Colombia,no,no,no,2026-12-23
+KM,Comoros,no,no,no,2026-12-23
+CG,Congo - Brazzaville,yes,no,no,2026-12-23
+CD,Congo - Kinshasa,yes,yes,no,2026-12-23
+CR,Costa Rica,no,no,no,2026-12-23
+CI,Côte d’Ivoire,no,no,no,2026-12-23
+HR,Croatia,yes,no,no,2026-12-23
+CU,Cuba,yes,yes,no,2026-12-23
+CY,Cyprus,no,no,no,2026-12-23
+CZ,Czechia,no,no,yes,2026-12-23
+DK,Denmark,no,no,yes,2026-12-23
+DJ,Djibouti,no,no,no,2026-12-23
+DM,Dominica,no,no,no,2026-12-23
+DO,Dominican Republic,no,no,no,2026-12-23
+EC,Ecuador,no,no,no,2026-12-23
+EG,Egypt,no,no,no,2026-12-23
+SV,El Salvador,no,no,no,2026-12-23
+GQ,Equatorial Guinea,no,no,no,2026-12-23
+ER,Eritrea,yes,no,no,2026-12-23
+EE,Estonia,no,no,no,2026-12-23
+SZ,Eswatini,no,no,no,2026-12-23
+ET,Ethiopia,no,yes,no,2026-12-23
+FJ,Fiji,no,no,no,2026-12-23
+FI,Finland,no,no,yes,2026-12-23
+FR,France,no,no,no,2026-12-23
+GA,Gabon,no,no,no,2026-12-23
+GM,Gambia,yes,no,no,2026-12-23
+GE,Georgia,no,no,no,2026-12-23
+DE,Germany,no,no,yes,2026-12-23
+GH,Ghana,no,no,no,2026-12-23
+GR,Greece,no,no,no,2026-12-23
+GD,Grenada,no,no,no,2026-12-23
+GT,Guatemala,no,no,no,2026-12-23
+GN,Guinea,no,no,no,2026-12-23
+GW,Guinea-Bissau,no,yes,no,2026-12-23
+GY,Guyana,no,no,no,2026-12-23
+HT,Haiti,yes,yes,no,2026-12-23
+HN,Honduras,no,no,no,2026-12-23
+HK,Hong Kong SAR China,no,no,no,2026-12-23
+HU,Hungary,no,no,yes,2026-12-23
+IS,Iceland,no,no,no,2026-12-23
+IN,India,no,no,yes,2026-12-23
+ID,Indonesia,yes,no,no,2026-12-23
+IR,Iran,yes,yes,no,2026-12-23
+IQ,Iraq,yes,yes,no,2026-12-23
+IE,Ireland,no,no,yes,2026-12-23
+IL,Israel,no,no,yes,2026-12-23
+IT,Italy,no,no,yes,2026-12-23
+JM,Jamaica,no,no,no,2026-12-23
+JP,Japan,no,no,no,2026-12-23
+JO,Jordan,no,no,no,2026-12-23
+KZ,Kazakhstan,no,no,no,2026-12-23
+KE,Kenya,no,no,no,2026-12-23
+KI,Kiribati,no,no,no,2026-12-23
+KW,Kuwait,no,no,no,2026-12-23
+KG,Kyrgyzstan,yes,no,no,2026-12-23
+LA,Laos,no,no,no,2026-12-23
+LV,Latvia,yes,no,no,2026-12-23
+LB,Lebanon,yes,yes,no,2026-12-23
+LS,Lesotho,yes,no,no,2026-12-23
+LR,Liberia,yes,no,no,2026-12-23
+LY,Libya,yes,yes,no,2026-12-23
+LI,Liechtenstein,no,no,no,2026-12-23
+LT,Lithuania,no,no,no,2026-12-23
+LU,Luxembourg,no,no,yes,2026-12-23
+MO,Macao SAR China,no,no,no,2026-12-23
+MG,Madagascar,no,no,no,2026-12-23
+MW,Malawi,no,no,no,2026-12-23
+MY,Malaysia,no,no,no,2026-12-23
+MV,Maldives,yes,no,no,2026-12-23
+ML,Mali,yes,yes,no,2026-12-23
+MT,Malta,no,no,no,2026-12-23
+MH,Marshall Islands,no,no,no,2026-12-23
+MR,Mauritania,no,no,no,2026-12-23
+MU,Mauritius,no,no,no,2026-12-23
+MX,Mexico,no,no,no,2026-12-23
+FM,Micronesia,no,no,no,2026-12-23
+MD,Moldova,no,no,no,2026-12-23
+MC,Monaco,no,no,no,2026-12-23
+MN,Mongolia,no,no,no,2026-12-23
+ME,Montenegro,no,no,no,2026-12-23
+MA,Morocco,no,no,no,2026-12-23
+MZ,Mozambique,yes,no,no,2026-12-23
+MM,Myanmar (Burma),yes,yes,no,2026-12-23
+NA,Namibia,no,no,no,2026-12-23
+NR,Nauru,no,no,no,2026-12-23
+NP,Nepal,yes,no,no,2026-12-23
+NL,Netherlands,no,no,yes,2026-12-23
+NZ,New Zealand,no,no,yes,2026-12-23
+NI,Nicaragua,yes,yes,no,2026-12-23
+NE,Niger,no,no,no,2026-12-23
+NG,Nigeria,yes,yes,no,2026-12-23
+KP,North Korea,yes,yes,no,2026-12-23
+MK,North Macedonia,no,no,no,2026-12-23
+NO,Norway,no,no,no,2026-12-23
+OM,Oman,no,no,no,2026-12-23
+PK,Pakistan,yes,yes,no,2026-12-23
+PW,Palau,no,no,no,2026-12-23
+PS,Palestinian Territories,yes,no,no,2026-12-23
+PA,Panama,no,no,no,2026-12-23
+PG,Papua New Guinea,no,no,no,2026-12-23
+PY,Paraguay,no,no,no,2026-12-23
+PE,Peru,no,no,no,2026-12-23
+PH,Philippines,yes,no,no,2026-12-23
+PL,Poland,no,no,yes,2026-12-23
+PT,Portugal,no,no,yes,2026-12-23
+QA,Qatar,no,no,no,2026-12-23
+RO,Romania,no,no,no,2026-12-23
+RU,Russia,yes,yes,no,2026-12-23
+RW,Rwanda,no,no,no,2026-12-23
+WS,Samoa,no,no,no,2026-12-23
+SM,San Marino,no,no,no,2026-12-23
+ST,São Tomé & Príncipe,no,no,no,2026-12-23
+SA,Saudi Arabia,no,no,no,2026-12-23
+SN,Senegal,no,no,no,2026-12-23
+RS,Serbia,no,no,no,2026-12-23
+SC,Seychelles,no,no,no,2026-12-23
+SL,Sierra Leone,no,no,no,2026-12-23
+SG,Singapore,no,no,no,2026-12-23
+SK,Slovakia,no,no,yes,2026-12-23
+SI,Slovenia,no,no,yes,2026-12-23
+SB,Solomon Islands,no,no,no,2026-12-23
+SO,Somalia,yes,yes,no,2026-12-23
+ZA,South Africa,no,no,no,2026-12-23
+KR,South Korea,no,no,no,2026-12-23
+SS,South Sudan,yes,yes,no,2026-12-23
+ES,Spain,no,no,yes,2026-12-23
+LK,Sri Lanka,no,no,no,2026-12-23
+KN,St. Kitts & Nevis,no,no,no,2026-12-23
+LC,St. Lucia,no,no,no,2026-12-23
+VC,St. Vincent & Grenadines,no,no,no,2026-12-23
+SD,Sudan,yes,yes,no,2026-12-23
+SR,Suriname,no,no,no,2026-12-23
+SE,Sweden,no,no,yes,2026-12-23
+CH,Switzerland,no,no,no,2026-12-23
+SY,Syria,yes,yes,no,2026-12-23
+TW,Taiwan,no,no,no,2026-12-23
+TJ,Tajikistan,no,no,no,2026-12-23
+TZ,Tanzania,no,no,no,2026-12-23
+TH,Thailand,no,no,no,2026-12-23
+TL,Timor-Leste,no,no,no,2026-12-23
+TG,Togo,no,no,no,2026-12-23
+TO,Tonga,no,no,no,2026-12-23
+TT,Trinidad & Tobago,no,no,no,2026-12-23
+TN,Tunisia,no,no,no,2026-12-23
+TR,Türkiye,no,no,no,2026-12-23
+TM,Turkmenistan,no,no,no,2026-12-23
+TV,Tuvalu,no,no,no,2026-12-23
+UG,Uganda,no,no,no,2026-12-23
+UA,Ukraine,yes,yes,no,2026-12-23
+AE,United Arab Emirates,no,no,no,2026-12-23
+GB,United Kingdom,no,no,yes,2026-12-23
+UY,Uruguay,no,no,no,2026-12-23
+UZ,Uzbekistan,yes,no,no,2026-12-23
+VU,Vanuatu,yes,no,no,2026-12-23
+VE,Venezuela,yes,yes,no,2026-12-23
+VN,Vietnam,yes,no,no,2026-12-23
+YE,Yemen,yes,yes,no,2026-12-23
+ZM,Zambia,no,no,no,2026-12-23
+ZW,Zimbabwe,yes,yes,no,2026-12-23

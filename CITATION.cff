@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the page it comes from."
+type: dataset
+title: "US LLC costs and bank country rules for non-US residents"
+authors:
+  - name: "US Company Cost"
+    website: "https://www.uscompanycost.com"
+abstract: >-
+  State fees, deadlines and three-year totals for a US LLC with one foreign owner in 14 states, and the countries that
+  Mercury, Relay and Bluevine refuse or accept.
+license: CC-BY-4.0
+url: "https://www.uscompanycost.com/data/"
+keywords:
+  - LLC
+  - non-resident
+  - company formation
+  - Form 5472
+  - Delaware
+  - Wyoming
+  - New Mexico
+  - open data
